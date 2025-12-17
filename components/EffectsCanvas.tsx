@@ -190,7 +190,7 @@ export default function EffectsCanvas({ videoElement, currentMode, handsResults 
     }
   };
 
-  const applyRainbowASCII = (ctx: CanvasRenderingContext2D, width: number, height: height) => {
+  const applyRainbowASCII = (ctx: CanvasRenderingContext2D, width: number, height: number) => {
     const ascii = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
     const fontSize = 10;
     
